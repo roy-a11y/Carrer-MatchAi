@@ -1,0 +1,50 @@
+{
+  "label_status": "Provisional project judgments based on the 2026-12-04 demo database; not independently verified relevance labels.",
+  "cases": [
+    {
+      "case_id": "ai_backend",
+      "candidate_id": 2,
+      "query": "Python FastAPI LLM backend engineering",
+      "remote_only": false,
+      "strict_location": null,
+      "relevant_jobs": [
+        {"job_id": 17, "title": "AI Backend Engineer"},
+        {"job_id": 18, "title": "AI Backend Engineer"}
+      ],
+      "rationale": "Both listings explicitly describe AI backend work and list Python, FastAPI, SQL and LLM."
+    },
+    {
+      "case_id": "entry_data_remote",
+      "candidate_id": 2,
+      "query": "entry level remote data analyst Python SQL Excel",
+      "remote_only": true,
+      "strict_location": null,
+      "relevant_jobs": [
+        {"job_id": 3, "title": "Data Analyst"}
+      ],
+      "rationale": "The listing is explicitly remote, has zero minimum experience, and requires Python and SQL."
+    },
+    {
+      "case_id": "junior_bengaluru",
+      "candidate_id": 2,
+      "query": "junior Python developer in Bengaluru",
+      "remote_only": false,
+      "strict_location": "Bengaluru",
+      "relevant_jobs": [
+        {"job_id": 5, "title": "Junior Python Developer"}
+      ],
+      "rationale": "The job title, location and zero minimum experience match the stated request."
+    },
+    {
+      "case_id": "remote_python_api",
+      "candidate_id": 2,
+      "query": "remote Python API developer",
+      "remote_only": true,
+      "strict_location": null,
+      "relevant_jobs": [
+        {"job_id": 19, "title": "Python Engineer"}
+      ],
+      "rationale": "The listing explicitly marks remote work, requires Python and FastAPI, and has zero minimum experience."
+    }
+  ]
+}

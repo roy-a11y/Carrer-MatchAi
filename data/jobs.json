@@ -1,0 +1,222 @@
+[
+  {
+    "title": "Python Backend Developer",
+    "description": "Build and maintain backend APIs using Python, FastAPI, and SQL.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "location": "Remote",
+    "min_experience": 1,
+    "company": null,
+    "is_remote": true,
+    "seed_key": "demo-job-001"
+  },
+  {
+    "title": "Data Analyst",
+    "description": "Analyze business data, write SQL queries, and create reports using Python and Excel.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel"
+    ],
+    "location": "Remote",
+    "min_experience": 0,
+    "company": null,
+    "is_remote": true,
+    "seed_key": "demo-job-002"
+  },
+  {
+    "title": "Senior AI Engineer",
+    "description": "Build AI applications using Python, PyTorch, and natural language processing.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "NLP"
+    ],
+    "location": "Remote",
+    "min_experience": 5,
+    "company": null,
+    "is_remote": true,
+    "seed_key": "demo-job-003"
+  },
+  {
+    "title": "Junior Python Developer",
+    "description": "Develop and test Python services with guidance from senior engineers.",
+    "skills": [
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "location": "Bengaluru",
+    "min_experience": 0,
+    "company": null,
+    "is_remote": null,
+    "seed_key": "demo-job-004"
+  },
+  {
+    "title": "FastAPI Engineer",
+    "description": "Design REST APIs, validate requests, and maintain backend services.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "SQL"
+    ],
+    "location": "Remote",
+    "min_experience": 2,
+    "company": null,
+    "is_remote": true,
+    "seed_key": "demo-job-005"
+  },
+  {
+    "title": "Full Stack Developer",
+    "description": "Build web interfaces and backend APIs for customer applications.",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Python",
+      "FastAPI"
+    ],
+    "location": "Hyderabad",
+    "min_experience": 2,
+    "company": null,
+    "is_remote": null,
+    "seed_key": "demo-job-006"
+  },
+  {
+    "title": "Data Engineer",
+    "description": "Build data pipelines and prepare reliable datasets for analytics.",
+    "skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "PostgreSQL"
+    ],
+    "location": "Bengaluru",
+    "min_experience": 3,
+    "company": null,
+    "is_remote": null,
+    "seed_key": "demo-job-007"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "description": "Train, evaluate, and deploy machine learning models.",
+    "skills": [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "Docker"
+    ],
+    "location": "Remote",
+    "min_experience": 3,
+    "company": null,
+    "is_remote": true,
+    "seed_key": "demo-job-008"
+  },
+  {
+    "title": "NLP Engineer",
+    "description": "Develop text classification and semantic search features.",
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "PyTorch"
+    ],
+    "location": "Pune",
+    "min_experience": 3,
+    "company": null,
+    "is_remote": null,
+    "seed_key": "demo-job-009"
+  },
+  {
+    "title": "MLOps Engineer",
+    "description": "Automate model deployment, monitoring, and machine learning workflows.",
+    "skills": [
+      "Python",
+      "Docker",
+      "CI/CD",
+      "MLflow"
+    ],
+    "location": "Remote",
+    "min_experience": 4,
+    "company": null,
+    "is_remote": true,
+    "seed_key": "demo-job-010"
+  },
+  {
+    "title": "QA Automation Engineer",
+    "description": "Create automated API and application tests.",
+    "skills": [
+      "Python",
+      "Pytest",
+      "API Testing",
+      "Git"
+    ],
+    "location": "Chennai",
+    "min_experience": 1,
+    "company": null,
+    "is_remote": null,
+    "seed_key": "demo-job-011"
+  },
+  {
+    "title": "Database Developer",
+    "description": "Design database tables, improve queries, and support backend teams.",
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "Database Design"
+    ],
+    "location": "Mumbai",
+    "min_experience": 2,
+    "company": null,
+    "is_remote": null,
+    "seed_key": "demo-job-012"
+  },
+  {
+    "title": "Business Intelligence Analyst",
+    "description": "Create dashboards and explain business trends using data.",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Data Analysis"
+    ],
+    "location": "Remote",
+    "min_experience": 1,
+    "company": null,
+    "is_remote": true,
+    "seed_key": "demo-job-013"
+  },
+  {
+    "title": "Cloud Backend Engineer",
+    "description": "Build and deploy Python APIs on cloud infrastructure.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "AWS",
+      "Docker"
+    ],
+    "location": "Bengaluru",
+    "min_experience": 3,
+    "company": null,
+    "is_remote": null,
+    "seed_key": "demo-job-014"
+  },
+  {
+    "title": "Product Data Analyst",
+    "description": "Analyze product usage and present insights to product teams.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Statistics",
+      "Excel"
+    ],
+    "location": "Delhi",
+    "min_experience": 2,
+    "company": null,
+    "is_remote": null,
+    "seed_key": "demo-job-015"
+  }
+]

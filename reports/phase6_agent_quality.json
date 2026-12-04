@@ -1,0 +1,15 @@
+{
+  "mode": "offline_scripted_groq_no_live_model",
+  "response_cases": 3,
+  "mocked_tool_dispatch_accuracy": 1.0,
+  "live_groq_tool_selection_accuracy": null,
+  "groundedness_check_pass_rate": 1.0,
+  "schema_compliance_rate": 1.0,
+  "valid_job_id_rate": 1.0,
+  "filter_check_pass_rate": 1.0,
+  "multi_turn_memory_passed": true,
+  "fallback_correctness_passed": true,
+  "unauthorized_tool_rejected": true,
+  "prompt_injection_contained": true,
+  "limitations": "Checks verify database fields and deterministic explanation templates; they do not judge arbitrary model prose or real Groq tool selection."
+}

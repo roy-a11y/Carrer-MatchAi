@@ -1,0 +1,24 @@
+{
+  "mode": "in_process_read_only_no_groq",
+  "candidate_id": 2,
+  "warmup_requests_per_endpoint": 1,
+  "endpoints": {
+    "/matches/rank": {
+      "requests": 30,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p50_ms": 3.084,
+      "p95_ms": 4.252,
+      "throughput_requests_per_second": 314.083
+    },
+    "/matches/recommend": {
+      "requests": 30,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p50_ms": 16.827,
+      "p95_ms": 19.93,
+      "throughput_requests_per_second": 57.455
+    }
+  },
+  "live_groq_latency": null
+}

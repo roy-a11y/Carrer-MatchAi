@@ -1,0 +1,125 @@
+{
+  "label_status": "Provisional project judgments based on the 2026-12-04 demo database; not independently verified relevance labels.",
+  "dataset_sha256": "debad12de21810073f1df712a3f0892adef838b1ebbff09a077b18185ae09df4",
+  "dataset_size": 4,
+  "k": 3,
+  "cases": [
+    {
+      "case_id": "ai_backend",
+      "eligible_count": 5,
+      "relevant_job_ids": [
+        17,
+        18
+      ],
+      "semantic_job_ids": [
+        19,
+        17,
+        18,
+        5,
+        3
+      ],
+      "recommendation_job_ids": [
+        19,
+        17,
+        18,
+        3,
+        5
+      ],
+      "semantic": {
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 0.5
+      },
+      "recommendation": {
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 0.5
+      }
+    },
+    {
+      "case_id": "entry_data_remote",
+      "eligible_count": 2,
+      "relevant_job_ids": [
+        3
+      ],
+      "semantic_job_ids": [
+        3,
+        19
+      ],
+      "recommendation_job_ids": [
+        19,
+        3
+      ],
+      "semantic": {
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      "recommendation": {
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 0.5
+      }
+    },
+    {
+      "case_id": "junior_bengaluru",
+      "eligible_count": 1,
+      "relevant_job_ids": [
+        5
+      ],
+      "semantic_job_ids": [
+        5
+      ],
+      "recommendation_job_ids": [
+        5
+      ],
+      "semantic": {
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      "recommendation": {
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      }
+    },
+    {
+      "case_id": "remote_python_api",
+      "eligible_count": 2,
+      "relevant_job_ids": [
+        19
+      ],
+      "semantic_job_ids": [
+        19,
+        3
+      ],
+      "recommendation_job_ids": [
+        19,
+        3
+      ],
+      "semantic": {
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      "recommendation": {
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0
+      }
+    }
+  ],
+  "aggregate": {
+    "semantic": {
+      "precision_at_3": 0.41666666666666663,
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 0.875
+    },
+    "recommendation": {
+      "precision_at_3": 0.41666666666666663,
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 0.75
+    }
+  }
+}
